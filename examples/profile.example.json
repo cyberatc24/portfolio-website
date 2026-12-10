@@ -1,0 +1,468 @@
+{
+  "_readme": "SAMPLE DATA: everything here is made up (Alex Example does not exist). Replace every value with your own true details, delete what you don't need, then run: npm run build. Dates: \"YYYY\" or \"MM/YYYY\". HTML is not allowed in text fields except where a field name ends in Html. The sample SECRET.DSK codes are in SECRET-DISK.md: change them before you publish.",
+  "site": {
+    "title": "Alex Example | ALEX.OS",
+    "description": "Alex Example: cloud engineer building AI tools. Explore projects, resume and certificates on an interactive retro computer.",
+    "shareDescription": "Boot the retro computer, insert a project disk, pull a binder.",
+    "osName": "AlexOS",
+    "machine": "AE-1985",
+    "promptUser": "alex",
+    "handleFirst": "alex",
+    "handleLast": "example",
+    "initials": "AE",
+    "copyrightYear": "2026",
+    "diskBoxLabel": "DISK FILE 80",
+    "visitorIp": false
+  },
+  "person": {
+    "name": "Alex Example",
+    "location": "Springfield",
+    "email": "alex@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-handle",
+    "website": "https://example.com",
+    "github": "https://github.com/your-handle",
+    "languages": "English, Spanish"
+  },
+  "hero": {
+    "headlineBefore": "I build cloud systems and AI tools that",
+    "headlineHighlight": "save people time",
+    "headlineAfter": "at work.",
+    "support": "Cloud engineer learning to ship AI products. Two sites live, two AI tools in progress.",
+    "whoamiLine": "Cloud engineer building AI tools."
+  },
+  "northStar": "By December 2027, I work as an AI engineer and my meeting-notes tool is used by 100 teams.",
+  "stickyNotes": [
+    {
+      "title": "NORTH STAR",
+      "text": "AI engineer by Dec 2027"
+    },
+    {
+      "title": "TODO",
+      "text": "Ship the notes bot demo"
+    },
+    {
+      "title": "TODO",
+      "text": "Write the recipe app README",
+      "color": "yellow"
+    },
+    {
+      "title": "TIP",
+      "text": "Type help on the screen",
+      "color": "blue"
+    }
+  ],
+  "about": "I like turning slow, manual work into small tools that just run. Outside work I cook, cycle and fix old radios.",
+  "aboutOlderSiteLabel": "example.com",
+  "contactLine": "Have a slow process that should be a tool? Let's talk.",
+  "experienceIntro": "8 years in cloud and infrastructure, now building AI tools.",
+  "yearsLabel": "8+ YEARS · CLOUD ENGINEERING",
+  "projects": [
+    {
+      "code": "CAFE",
+      "file": "CAFE.DSK",
+      "category": "live",
+      "name": "Corner Cafe website",
+      "status": "LIVE",
+      "since": "since 2025",
+      "tagline": "A real website for a small local cafe.",
+      "short": "Menu, opening hours and table booking for a cafe.",
+      "card": "A neighbourhood cafe took bookings only by phone. I built a site with an online menu and a simple booking form the owner manages herself.",
+      "what": "The website for a small neighbourhood cafe (sample project).",
+      "problem": "Bookings came only by phone and the menu was a photo.",
+      "myPart": "I designed and built the site and the owner's admin page.",
+      "tech": [
+        "HTML and CSS",
+        "Supabase (database)"
+      ],
+      "worksToday": [
+        "Online menu the owner edits",
+        "Table booking form",
+        "Opening hours on the home page"
+      ],
+      "plannedLabel": "Next",
+      "planned": [
+        "Online payments",
+        "Loyalty stamps"
+      ],
+      "links": [
+        {
+          "label": "Visit example.com",
+          "url": "https://example.com"
+        }
+      ]
+    },
+    {
+      "code": "NOTE",
+      "file": "NOTES.DSK",
+      "category": "ai",
+      "name": "Meeting notes bot",
+      "status": "IN PROGRESS",
+      "since": "started 2026",
+      "tagline": "Turns a meeting recording into action items.",
+      "short": "Recording in, summary and action items out.",
+      "card": "Teams lose decisions in long meetings. This bot listens to a recording and sends a short summary with owners and due dates.",
+      "what": "An AI assistant that summarises meeting recordings (sample project).",
+      "problem": "Nobody remembers who agreed to do what.",
+      "myPart": "Designing and building it end to end.",
+      "tech": [
+        "Python",
+        "Speech-to-text API",
+        "LLM API"
+      ],
+      "worksToday": [
+        "Upload a recording",
+        "Get a summary"
+      ],
+      "planned": [
+        "Action items sent to chat",
+        "Calendar follow-ups"
+      ],
+      "links": [
+        {
+          "label": "Demo coming soon",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "code": "CHEF",
+      "file": "RECIPES.DSK",
+      "category": "ai",
+      "color": "#5B8DB8",
+      "name": "Fridge-to-recipe app",
+      "status": "PROTOTYPE",
+      "since": "2026",
+      "tagline": "Photo of your fridge in, dinner idea out.",
+      "short": "Suggests recipes from what you already have.",
+      "card": "Food goes to waste because nobody knows what to cook. Take a photo of your fridge and get three recipes that use what is there.",
+      "what": "A small app that suggests recipes from a photo (sample project).",
+      "problem": "Food waste and the nightly 'what's for dinner?'",
+      "myPart": "Prototype, prompt design and testing.",
+      "tech": [
+        "React",
+        "Vision model API"
+      ],
+      "worksToday": [
+        "Photo upload",
+        "Three recipe ideas"
+      ],
+      "planned": [
+        "Shopping list",
+        "Diet filters"
+      ],
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/your-handle"
+        }
+      ]
+    },
+    {
+      "code": "RAD",
+      "file": "RADIO.DSK",
+      "category": "personal",
+      "name": "Old radio restorations",
+      "status": "ONGOING",
+      "since": "since 2019",
+      "tagline": "Bringing 1970s radios back to life.",
+      "short": "A log of radios I have repaired.",
+      "card": "A weekend hobby: I repair old valve and transistor radios and write up each fix.",
+      "what": "A personal log of radio repairs (sample project).",
+      "problem": "Good old radios end up in landfill.",
+      "myPart": "Repairs, photos and write-ups.",
+      "tech": [
+        "Soldering iron",
+        "Patience"
+      ],
+      "worksToday": [
+        "12 radios restored"
+      ],
+      "planned": [
+        "A video series"
+      ],
+      "links": [
+        {
+          "label": "Blog coming soon",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "code": "SEC",
+      "file": "GUARD.DSK",
+      "category": "security",
+      "name": "Cloud cost and security alerts",
+      "status": "IN USE",
+      "since": "2024",
+      "tagline": "Emails the team before a mistake becomes a bill.",
+      "short": "Alerts for public buckets, open ports and cost spikes.",
+      "card": "Small mistakes in the cloud become big bills or leaks. I built alerts that email the team about public storage, open ports and sudden cost spikes.",
+      "what": "Automated cloud alerts for a small team (sample project).",
+      "problem": "Misconfigurations were found weeks late.",
+      "myPart": "Designed and built the rules and the email alerts.",
+      "tech": [
+        "Cloud functions",
+        "Infrastructure as code"
+      ],
+      "worksToday": [
+        "Public storage alerts",
+        "Open port alerts",
+        "Daily cost check"
+      ],
+      "planned": [
+        "Auto-fix for common issues"
+      ],
+      "links": [
+        {
+          "label": "Write-up coming soon",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Cloud Engineer",
+      "company": "Example Corp, Springfield",
+      "from": "04/2022",
+      "to": "Current",
+      "highlights": [
+        "Moved 30 services to the cloud with no downtime.",
+        "Cut the monthly cloud bill by 25% with rightsizing and alerts.",
+        "Set up security checks in every deployment pipeline."
+      ],
+      "summary": [
+        "Led the move of 30 internal services to the cloud with zero downtime.",
+        "Reduced monthly cloud spend by 25% through rightsizing, schedules and cost alerts.",
+        "Added automated security checks to every deployment pipeline.",
+        "Mentored three junior engineers."
+      ],
+      "resume": [
+        "Led the migration of 30 internal services to the cloud with zero customer-facing downtime.",
+        "Reduced monthly cloud spend by 25% through rightsizing, start/stop schedules and cost alerts.",
+        "Introduced automated infrastructure and container scanning in CI/CD, blocking misconfigurations before release.",
+        "Mentored three junior engineers on cloud fundamentals and on-call practice."
+      ]
+    },
+    {
+      "role": "Systems Engineer",
+      "company": "Sample Networks Ltd",
+      "from": "06/2019",
+      "to": "03/2022",
+      "highlights": [
+        "Ran 200 servers for a regional ISP.",
+        "Automated patching with scripts."
+      ],
+      "summary": [
+        "Ran and patched about 200 Linux and Windows servers.",
+        "Wrote automation that cut patching time from two days to two hours."
+      ],
+      "resume": [
+        "Administered about 200 Linux and Windows servers for a regional internet provider.",
+        "Automated monthly patching, cutting the maintenance window from two days to two hours."
+      ]
+    },
+    {
+      "role": "IT Support Engineer",
+      "company": "Demo Retail Group",
+      "from": "07/2017",
+      "to": "05/2019",
+      "firstJob": true,
+      "highlights": [
+        "Supported 15 shops and 300 staff."
+      ],
+      "summary": [
+        "First-line and second-line support for 15 shops and 300 staff."
+      ],
+      "resume": [
+        "Provided first- and second-line IT support for 15 retail sites and 300 staff."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Cloud",
+      "featured": [
+        "Cloud architecture",
+        "Infrastructure as code",
+        "Networking"
+      ],
+      "all": [
+        "Virtual networks",
+        "Load balancers",
+        "Object storage",
+        "Serverless functions",
+        "Terraform",
+        "Cost management"
+      ]
+    },
+    {
+      "group": "Security",
+      "featured": [
+        "Identity and access",
+        "Pipeline security"
+      ],
+      "all": [
+        "Least-privilege access",
+        "Secrets management",
+        "Container scanning",
+        "Security alerts"
+      ]
+    },
+    {
+      "group": "AI",
+      "featured": [
+        "LLM APIs",
+        "Prompt design"
+      ],
+      "all": [
+        "Retrieval (RAG)",
+        "Speech-to-text",
+        "Evaluation basics"
+      ]
+    },
+    {
+      "group": "Code",
+      "featured": [
+        "Python",
+        "Bash"
+      ],
+      "all": [
+        "JavaScript",
+        "SQL",
+        "Git",
+        "Docker"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Example Cloud Practitioner",
+      "short": "Cloud Practitioner",
+      "issuer": "Example Cloud Institute",
+      "year": "2019",
+      "category": "Cloud",
+      "status": "done"
+    },
+    {
+      "name": "Example Certified Security Professional",
+      "short": "Security Pro #482913",
+      "journeyName": "Security Professional (#482913)",
+      "issuer": "ID #482913 · Example Security Institute",
+      "year": "2021",
+      "category": "Cybersecurity",
+      "status": "done",
+      "credentialId": "#482913"
+    },
+    {
+      "name": "Example Cloud Architect Associate",
+      "short": "Cloud Architect",
+      "issuer": "Example Cloud Institute",
+      "year": "2023",
+      "category": "Cloud",
+      "status": "done"
+    },
+    {
+      "name": "Example AI Foundations",
+      "short": "AI Foundations",
+      "issuer": "Example AI Academy",
+      "year": "2025",
+      "category": "AI",
+      "status": "done"
+    },
+    {
+      "name": "Example Kubernetes Associate",
+      "short": "Kubernetes Associate",
+      "issuer": "In progress",
+      "year": "",
+      "category": "Cloud",
+      "status": "wip"
+    }
+  ],
+  "training": [
+    {
+      "topic": "Applied AI",
+      "textHtml": "<b>Applied AI</b>: in progress."
+    },
+    {
+      "topic": "Kubernetes",
+      "textHtml": "<b>Kubernetes</b>: studying for the associate exam."
+    },
+    {
+      "topic": "AI Security",
+      "textHtml": "<b>AI Security</b>: planned."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science: Computer Science",
+      "institution": "Springfield University",
+      "year": "2017"
+    }
+  ],
+  "builderJourney": [
+    {
+      "when": "2025",
+      "title": "Corner Cafe website goes live",
+      "note": "example.com"
+    },
+    {
+      "when": "Mar 2026",
+      "title": "Started the meeting notes bot",
+      "note": "First AI product"
+    },
+    {
+      "when": "Aug 2026",
+      "title": "Fridge-to-recipe prototype",
+      "note": "Built in a weekend"
+    }
+  ],
+  "learningNow": [
+    {
+      "when": "Now",
+      "title": "Example Kubernetes Associate",
+      "note": "In progress"
+    }
+  ],
+  "resume": {
+    "roleLine": "CLOUD ENGINEER | INFRASTRUCTURE AS CODE | SECURITY | AI TOOLS",
+    "summary": "Cloud engineer with 8+ years in infrastructure, automation and cloud security, now building AI tools. Experienced in migrations, cost control and secure deployment pipelines. (Sample resume: replace with your own.)",
+    "skills": [
+      {
+        "group": "Cloud",
+        "text": "Virtual networks, load balancers, object storage, serverless, Terraform, cost management"
+      },
+      {
+        "group": "Security",
+        "text": "Identity and access, secrets management, container scanning, security alerts"
+      },
+      {
+        "group": "AI",
+        "text": "LLM APIs, prompt design, retrieval (RAG), speech-to-text"
+      },
+      {
+        "group": "Code",
+        "text": "Python, Bash, JavaScript, SQL, Git, Docker"
+      }
+    ],
+    "certifications": [
+      "Example Certified Security Professional (#482913), 2021",
+      "Example Cloud Architect Associate, 2023",
+      "Example AI Foundations, 2025",
+      "Example Cloud Practitioner, 2019"
+    ],
+    "languages": "English, Spanish",
+    "showPhone": false,
+    "phone": "+00 0000 000000"
+  },
+  "secret": {
+    "hint": "HINT: The code is a certificate ID on this page. Find it, then have a try."
+  },
+  "plantTips": [
+    "Psst. Try the floppy disk box.",
+    "Thanks for the water!",
+    "Type help on the screen.",
+    "Pull a binder. I won't tell.",
+    "There is a disk nobody talks about."
+  ]
+}

@@ -1,0 +1,12 @@
+run = "HOST=0.0.0.0 npm start"
+entrypoint = "profile.json"
+modules = ["nodejs-20"]
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[deployment]
+build = ["npm", "run", "build"]
+publicDir = "dist"
+deploymentTarget = "static"

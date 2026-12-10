@@ -1,0 +1,55 @@
+<style>
+/* ===== retro pack ===== */
+/* desk lamp: bulb + light beam, clearly on or off */
+.dtop{pointer-events:none}.dtop>*{pointer-events:auto}
+.lamp .lbulb{left:82px;top:53px;width:11px;height:11px;border-radius:50%;background:#FFF1B8;border:0!important;box-shadow:0 0 10px 5px rgba(255,214,110,.9),0 0 34px 12px rgba(255,214,110,.4);z-index:0;transition:background .2s,box-shadow .2s}
+.lamp .lshade{z-index:1}
+.lamp .lbeam{left:-1px;top:56px;width:180px;height:250px;border:0;background:linear-gradient(rgba(255,226,140,.62),rgba(255,226,140,.18) 60%,rgba(255,226,140,0));clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);transform-origin:90px 0;transform:rotate(40deg);pointer-events:none;z-index:-1;transition:opacity .25s}
+.lamp[aria-pressed=false] .lbulb{background:#8C857A;box-shadow:none}
+.lamp[aria-pressed=false] .lbeam{opacity:0}
+.lamp.flick .lbeam,.lamp.flick .lbulb{animation:lflick .45s steps(2) 1}
+@keyframes lflick{0%{opacity:.2}30%{opacity:1}55%{opacity:.35}100%{opacity:1}}
+.room.lamp-off .lside{filter:brightness(.82) saturate(.9);transition:filter .25s}
+.room .lside{transition:filter .25s}
+.lamp:hover .lshade{filter:brightness(1.1)}
+/* keyboard keys are clickable */
+.kbd .k{cursor:pointer}
+.kbd .k:active{transform:translateY(2px)}
+.kbd .k.lit{background:#FFD23F}
+/* section cards flutter on hover, like the pinned notes (gentler on wide cards) */
+.band .box,.certs span,.log.rail li.jshow p{transform-origin:50% 0;transition:box-shadow .25s}
+.band .box:hover{animation:bflut .7s cubic-bezier(.3,1.4,.5,1) forwards;box-shadow:10px 12px 0 var(--line);position:relative;z-index:3}
+.certs span:hover{animation:nflut .7s cubic-bezier(.3,1.4,.5,1) forwards;position:relative;z-index:3}
+@keyframes bflut{30%{transform:rotate(1.6deg) scale(1.015)}60%{transform:rotate(-1deg) scale(1.02)}100%{transform:rotate(0) translateY(-6px) scale(1.02)}}
+/* pinned notes: flutter on hover */
+.pins .note{transform-origin:50% 0;transition:box-shadow .25s}
+.pins .note:hover{animation:nflut .7s cubic-bezier(.3,1.4,.5,1) forwards;box-shadow:8px 12px 0 rgba(0,0,0,.35);z-index:4;cursor:default}
+.pins .note:hover::before{animation:npin .45s ease-out}
+@keyframes nflut{30%{transform:rotate(7deg) scale(1.05)}60%{transform:rotate(-4deg) scale(1.07)}100%{transform:rotate(0) translateY(-6px) scale(1.07)}}
+@keyframes npin{40%{transform:translateY(-5px) scale(1.2)}}
+/* dial-up toast */
+.gdial{position:fixed;left:16px;bottom:16px;z-index:85;display:flex;flex-direction:column;gap:4px;width:min(300px,calc(100vw - 32px));background:#16120E;color:#FFC861;border:3px solid var(--line);box-shadow:5px 5px 0 rgba(0,0,0,.4);padding:8px 10px;font:400 18px/1.15 "VT323",monospace;text-transform:uppercase}
+.gdial[hidden]{display:none}
+.gdial b{font-weight:400;color:#16120E;background:#FFC861;align-self:flex-start;padding:0 6px}
+.gdial-bar{height:10px;border:2px solid #FFC861}
+.gdial-bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#FFC861 0 6px,transparent 6px 8px);transition:width 1.4s steps(12)}
+/* screen extras: channels, static, crash, tv */
+.screen.chg .inner,.screen.chg .ss{filter:hue-rotate(72deg) saturate(1.5)}
+.screen.chw .inner,.screen.chw .ss{filter:grayscale(1) brightness(1.25) contrast(1.05)}
+.screen .stat{position:absolute;inset:0;z-index:7;border-radius:inherit;pointer-events:none;opacity:0;background:repeating-linear-gradient(0deg,#111 0 2px,#777 2px 3px,#ddd 3px 4px,#333 4px 6px);background-size:100% 9px}
+.screen.static .stat{opacity:1;animation:wxn .12s steps(3) infinite}
+.screen .osd{position:absolute;right:18px;top:14px;z-index:8;font:400 26px "VT323",monospace;color:#7CFF9B;text-shadow:0 0 8px #39FF6A;opacity:0;pointer-events:none}
+.screen .osd.show{opacity:1}
+.screen .bsod{position:absolute;inset:0;z-index:9;border-radius:inherit;background:#0000A8;color:#fff;padding:9% 8%;font:400 clamp(15px,2vw,22px)/1.35 "VT323","Space Mono",monospace;display:none;cursor:pointer}
+.screen .bsod b{display:inline-block;background:#AAAAAA;color:#0000A8;padding:0 8px;margin-bottom:14px}
+.screen.crash .bsod{display:block}
+.chk{font-size:11px!important;width:auto!important;padding:0 7px!important}
+.dbox.wp{cursor:pointer;font:700 9px/1.2 "Space Mono",monospace;padding:4px 6px;flex-direction:column;gap:2px;white-space:normal;overflow:hidden}
+.dbox.wp b{font-size:11px}
+.dbox.wp[aria-pressed="true"]{background:#E0533D!important;color:#fff}
+/* tear-off calendar */
+.tearpg{position:absolute;left:-3px;right:-3px;top:-3px;bottom:-3px;background:#fff;border:3px solid var(--line);display:flex;flex-direction:column;align-items:center;transform-origin:50% 0;z-index:3}
+.tearpg.go{animation:tear 1.2s ease-in forwards}
+@keyframes tear{20%{transform:rotate(-8deg)}35%{transform:rotate(6deg) translateY(4px)}100%{transform:translate(40px,140px) rotate(48deg);opacity:0}}
+.cas .lb.hand{font:italic 700 12px/1.2 "Space Mono",monospace;color:#1F3FA0}
+</style>

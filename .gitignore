@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+.env
+# Your private details (see README: "Keep your real details private")
+profile.local.json
+secret.local.json

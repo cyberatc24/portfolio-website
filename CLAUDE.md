@@ -1,0 +1,1 @@
+Read and follow AGENTS.md in this folder. It explains how to turn this template into someone's own portfolio: run `npm run fresh -- --yes`, edit only profile.json with their true details, never invent content, then `npm run build` and check the output.
